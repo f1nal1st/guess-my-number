@@ -10,14 +10,15 @@ const buttonCheck = document.querySelector('.check')
 const body = document.querySelector('body')
 const buttonAgain = document.querySelector('.again')
 let userTries = []
-let highScoreNumber = userTries.sort((a, b) => b - a)
+let highScoreNumber = userTries.sort((a, b) => a - b)
+
 
 function main () {
     if (userInput.value <= 0) {
         message.textContent = 'The wrong format'
     } else if (Number(userInput.value) === secretNumber) {
         message.textContent = 'You won!'
-        body.style.backgroundColor = 'yellow'
+        body.style.backgroundColor = 'green'
         document.querySelector('.number').style.width = '30rem'
         scoreNumber--
         score.textContent = scoreNumber
@@ -48,7 +49,7 @@ function reset () {
     userInput.value = ''
     message.textContent = 'Start guessing...'
     buttonCheck.disabled = false
-    document.querySelector('.number').textContent = '?'
+   document.querySelector('.number').textContent = '?'
     body.style.backgroundColor = '#222'
     document.querySelector('.number').style.width = '15rem'
     secretNumber = Math.floor(Math.random() * 100)
