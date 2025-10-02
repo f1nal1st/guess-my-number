@@ -17,7 +17,7 @@ function main () {
         message.textContent = 'The wrong format'
     } else if (Number(userInput.value) === secretNumber) {
         message.textContent = 'You won!'
-        body.style.backgroundColor = 'green'
+        body.style.backgroundColor = 'yellow'
         document.querySelector('.number').style.width = '30rem'
         scoreNumber--
         score.textContent = scoreNumber
